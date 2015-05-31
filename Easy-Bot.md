@@ -136,6 +136,8 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **lowest_page -** Lowest page to search.
 
+**hashtag_series -** If you include series names in your message make them into a hashtag.
+
 **message -** Add a message for your tweets.
 
 **More info on options for your message below!**
@@ -161,6 +163,8 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **lowest_page -** Lowest page to search.
 
+**hashtag_series -** If you include series names in your message make them into a hashtag.
+
 **message -** Add a message for your tweets.
 
 **More info on options for your message below!**
@@ -185,6 +189,8 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 **highest_page -** Highest page to search.
 
 **lowest_page -** Lowest page to search.
+
+**hashtag_series -** If you include series names in your message make them into a hashtag.
 
 **message -** Add a message for your tweets.
 
