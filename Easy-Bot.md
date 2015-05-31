@@ -33,7 +33,7 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **Safebooru:** Tag limit is huge, nothing to worry about.
 
-**Sankaku:** Limited to 3. If logged in - limited to 9.
+**Sankaku:** Limited to 5. If logged in - limited to 9.
 
 **Dropbox:** None.
 
