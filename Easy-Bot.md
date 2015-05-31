@@ -74,6 +74,8 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **ignore_long_imgs -** Long (in height) images don't look good in Tweetdeck.
 
+**source_only_if_pixiv -** Only post URL source if it's a Pixiv link.
+
 ###xml_settings
 **You can use the XML option if you want a custom message for each image you have!**
 
