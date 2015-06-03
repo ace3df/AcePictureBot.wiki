@@ -25,9 +25,11 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **XML:** If the XML entries are at 5000+ you might see it go 3 seconds slower.
 
-**Random:** None.
+**Folder:** None.
 
 **Pixiv:** -Soon-
+
+**Pixiv Spotlight (PixivSL):** It can take a bit of effort to maintain new releases (if you're not using the warn me function).
 
 **Danbooru:** God this site is awful. 2 Tag limit. If you want SFW images you can only use one tag. If you want to order by ratings AND be SFW you have no tags to work with.
 
@@ -114,6 +116,15 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 ###pixiv_settings
 **Don't use for now!**
+
+###pixivsl_settings
+**ids -** A lot of Pixiv SpotLight URL IDs in a list followed by the images that will be IGNORED (the first image starts as the number 0)!
+
+**random -** It will go with a random image from a random spotlight (if False it will go in order you've set up in the list).
+
+**message -** Add a message for your tweets.
+
+**More info on options for your message below!**
 
 ###danbooru_settings
 **Get a image based on your search from danbooru!**
@@ -209,12 +220,13 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 ##Message Options
 **{% filename %} -** (ONLY: Folder, Dropbox, XML) Put the image filename into the message.
 
-**{% url %} -** (ONLY: Pixiv, Dan/SafeBooru, Sankaku) Put the image URL into the message (If Dan/Safebooru or Sankaku it will try to use the Pixiv Source URL, if there isn't one down, it will just post the site URL).
+**{% url %} -** (ONLY: Pixiv/Spotlight, Dan/SafeBooru, Sankaku) Put the image URL into the message (If Dan/Safebooru or Sankaku it will try to use the Pixiv Source URL, if there isn't one down, it will just post the site URL).
 
-**{% artist %} -** (ONLY: Pixiv, Dan/SafeBooru, Sankaku) Put the artist name if possible into the message.
+**{% msg %} -** (ONLY: Pixiv Spotlight, XML) Show the original message of that image (pixiv spotlight image title, XML entry message).
+**{% artist %} -** (ONLY: Pixiv/Spotlight, Dan/SafeBooru, Sankaku) Put the artist name if possible into the message.
 
-**{% chars %} -** (ONLY: Pixiv, Dan/SafeBooru, Sankaku) Put the characters what are in the image into the message (currently will only put the first character, will later use Pastebin if more than one (and if user wants to)).
+**{% chars %} -** (ONLY: Dan/SafeBooru, Sankaku) Put the characters what are in the image into the message (currently will only put the first character, will later use Pastebin if more than one (and if user wants to)).
 
-**{% series %} -** (ONLY: Pixiv, Dan/SafeBooru, Sankaku) Put the series that the image is from (the anime, etc.) into the message.
+**{% series %} -** (ONLY: Dan/SafeBooru, Sankaku) Put the series that the image is from (the anime, etc.) into the message.
 
 **{% hash %} -** (ALL) Put the image hash into the message.
