@@ -222,7 +222,10 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **{% url %} -** (ONLY: Pixiv/Spotlight, Dan/SafeBooru, Sankaku) Put the image URL into the message (If Dan/Safebooru or Sankaku it will try to use the Pixiv Source URL, if there isn't one down, it will just post the site URL).
 
-**{% msg %} -** (ONLY: Pixiv Spotlight, XML) Show the original message of that image (pixiv spotlight image title, XML entry message).
+**{% title %} -** (ONLY: Pixiv Spotlight) Show the original title of that image.
+
+**{% msg %} -** (ONLY: XML) Show the original message of that image (XML entry message).
+
 **{% artist %} -** (ONLY: Pixiv/Spotlight, Dan/SafeBooru, Sankaku) Put the artist name if possible into the message.
 
 **{% chars %} -** (ONLY: Dan/SafeBooru, Sankaku) Put the characters what are in the image into the message (currently will only put the first character, will later use Pastebin if more than one (and if user wants to)).
