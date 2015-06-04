@@ -4,8 +4,6 @@
 * Limitaions
 * Settings Overview
 
-## Don't use Pixiv for now. Needs a lot more testing
-
 ## Introduction
 This project was to compile the 100+ "easy image" bots into one complete open source project.
 
@@ -27,11 +25,9 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **Folder:** None.
 
-**Pixiv:** -Soon-
+**Pixiv:** It's pretty hard to get good images if you don't have a premium account (unless I'm missing something here.)
 
-**Pixiv Spotlight (PixivSL):** It can take a bit of effort to maintain new releases (if you're not using the warn me function).
-
-**Danbooru:** God this site is awful. 2 Tag limit. If you want SFW images you can only use one tag. If you want to order by ratings AND be SFW you have no tags to work with.
+**Danbooru:** 2 Tag limit. It's terrible (unless once again, I'm missing something here.)
 
 **Safebooru:** Tag limit is huge, nothing to worry about.
 
@@ -58,7 +54,7 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **time_delay -** The delay between each post.
 
-**post_type -** What you want to post with (Options: xml, random, pixiv, danbooru, safebooru, sankaku, dropbox)
+**post_type -** What you want to post with (Options: xml, folder, pixiv, danbooru, safebooru, sankaku, dropbox)
 
 **More info on these types below!**
 
@@ -83,9 +79,9 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 
 **file_location -** The location of the .xml file
 
-**Look at the example.xml file to see how to set up it!**
+**Look at the example.xml file to see how it is setup!
 
-**You can also use the folder_to_xml.py to help you put images into an .xml file!**
+You can also find folders_to_xml.py in the Tools folder to help you auto generate a .xml file!**
 
 **random -** Randomize what image to use (if False, it will go from top to bottom)
 
@@ -96,7 +92,7 @@ This project was to compile the 100+ "easy image" bots into one complete open so
 **reset_on_complete -** Once every image has been used, it will go through them all again (if False it will simply not use XML post type again until you've added more or cleared your .xml file)
 
 ##folder_settings
-**This will randomly select a image from what folders you tell it to!**
+**This will randomly select an image from what folders you tell it to!**
 
 **folder_locations -** Folders you want to use (Have this in a list. Look at the example_settings.py).
 
