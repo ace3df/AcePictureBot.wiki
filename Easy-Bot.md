@@ -1,3 +1,8 @@
+## Note
+This project is very early and there are quote a lot of bugs. 
+
+A lot of the code is simple place holders (i.e start_new_thread > Thread())
+
 * Introduction
 * Requirements
 * Quick Setup
