@@ -1,6 +1,8 @@
 ## Note
 This project is very early and there are quote a lot of bugs. 
 
+This page is also a mess as I change things around. Just look at the example files and search for the settings you want info on here.
+
 A lot of the code is simple place holders (i.e start_new_thread > Thread())
 
 * Introduction
@@ -8,37 +10,6 @@ A lot of the code is simple place holders (i.e start_new_thread > Thread())
 * Quick Setup
 * Limitaions
 * Settings Overview
-
-## Introduction
-This project was to compile the 100+ "easy image" bots into one complete open source project.
-
-## Requirements
-* Python 2.7+
-* [Tweepy](https://github.com/tweepy/tweepy)
-* (If using Pixiv/Danbooru/Safebooru/Sanakaku) [BeautifulSoup3](http://www.crummy.com/software/BeautifulSoup/bs3/)
-* (If using Dropbox) [Dropbox Python](https://pypi.python.org/pypi/dropbox)
-
-## Quick Setup
-1. Download Bot.pt and Settings.py
-2. Set up a Twitter App to get your API key (https://apps.twitter.com/).
-3. Edit the Settings.py to your needs.
-
-## Limitations
-**Twitter:** Just API limits, read them up here: [Part 1](https://dev.twitter.com/rest/public/rate-limits) [Part 2](https://dev.twitter.com/rest/public/rate-limiting)
-
-**XML:** If the XML entries are at 5000+ you might see it go 3 seconds slower.
-
-**Folder:** None.
-
-**Pixiv:** It's pretty hard to get good images if you don't have a premium account (unless I'm missing something here.)
-
-**Danbooru:** 2 Tag limit. It's terrible (unless once again, I'm missing something here.)
-
-**Safebooru:** Tag limit is huge, nothing to worry about.
-
-**Sankaku:** Limited to 5. If logged in - limited to 9.
-
-**Dropbox:** None.
 
 ## Settings Overview
 ###credentials
